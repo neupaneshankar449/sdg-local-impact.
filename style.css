@@ -1,0 +1,211 @@
+
+/* 1. Global settings */
+:root {
+    --primary: #087e8b;
+    --dark: #12343b;
+    --light: #eaf7f8;
+    --white: #ffffff;
+    --text: #263238;
+    --border: #d5e3e5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background: #f5f9fa;
+}
+
+/* 2. Header */
+header {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 2.3rem;
+    margin-bottom: 8px;
+}
+
+/* 3. Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    background: var(--dark);
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a9e9ed;
+}
+
+/* 4. Main content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    color: var(--primary);
+    margin-bottom: 18px;
+}
+
+/* 5. Search and filter controls */
+.controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+    align-items: center;
+}
+
+.controls input,
+.controls select {
+    width: 100%;
+}
+
+input,
+select {
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.favourite-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 6. Summary */
+#summary {
+    background: var(--light);
+    padding: 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* 7. Water record cards */
+.records-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.record-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    overflow-wrap: anywhere;
+}
+
+.record-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.record-card p {
+    margin-bottom: 8px;
+}
+
+/* 8. Buttons */
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: var(--dark);
+}
+
+.favourite-button {
+    margin-top: 12px;
+}
+
+/* 9. Report form */
+#reportForm {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    max-width: 600px;
+}
+
+#reportForm input,
+#reportForm select {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+/* 10. Footer */
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+}
+
+/* 11. Tablet responsive design */
+@media (max-width: 850px) {
+    .records-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* 12. Mobile responsive design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .controls,
+    .records-grid {
+        grid-template-columns: 1fr;
+    }
+}
