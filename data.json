@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "area": "Thumpokhara",
+    "supplySource": "Community water supply",
+    "supplyDays": 4,
+    "supplyTime": "05:30–07:30",
+    "durationHours": 2,
+    "availability": "Regular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-14"
+  },
+  {
+    "id": 2,
+    "area": "Bahunthana",
+    "supplySource": "Community water supply",
+    "supplyDays": 3,
+    "supplyTime": "06:00–08:00",
+    "durationHours": 2,
+    "availability": "Irregular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-14"
+  },
+  {
+    "id": 3,
+    "area": "Dharapani",
+    "supplySource": "Local storage tank",
+    "supplyDays": 5,
+    "supplyTime": "06:00–08:30",
+    "durationHours": 2.5,
+    "availability": "Regular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-13"
+  },
+  {
+    "id": 4,
+    "area": "Simalchaur",
+    "supplySource": "Community water supply",
+    "supplyDays": 2,
+    "supplyTime": "06:30–08:00",
+    "durationHours": 1.5,
+    "availability": "Unpredictable",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-13"
+  },
+  {
+    "id": 5,
+    "area": "Pipalbot",
+    "supplySource": "Local spring",
+    "supplyDays": 6,
+    "supplyTime": "05:00–07:00",
+    "durationHours": 2,
+    "availability": "Regular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-12"
+  },
+  {
+    "id": 6,
+    "area": "Bhirpani",
+    "supplySource": "Community water supply",
+    "supplyDays": 3,
+    "supplyTime": "07:00–09:00",
+    "durationHours": 2,
+    "availability": "Irregular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-12"
+  },
+  {
+    "id": 7,
+    "area": "Chisapani",
+    "supplySource": "Local storage tank",
+    "supplyDays": 4,
+    "supplyTime": "05:30–08:00",
+    "durationHours": 2.5,
+    "availability": "Regular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-11"
+  },
+  {
+    "id": 8,
+    "area": "Aapchaur",
+    "supplySource": "Community water supply",
+    "supplyDays": 1,
+    "supplyTime": "06:00–07:00",
+    "durationHours": 1,
+    "availability": "Unpredictable",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-11"
+  },
+  {
+    "id": 9,
+    "area": "Bhandarikhola",
+    "supplySource": "Local spring",
+    "supplyDays": 5,
+    "supplyTime": "05:00–07:30",
+    "durationHours": 2.5,
+    "availability": "Regular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-10"
+  },
+  {
+    "id": 10,
+    "area": "Kholakharka",
+    "supplySource": "Community water supply",
+    "supplyDays": 2,
+    "supplyTime": "06:30–08:00",
+    "durationHours": 1.5,
+    "availability": "Irregular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-10"
+  },
+  {
+    "id": 11,
+    "area": "Dandagaun",
+    "supplySource": "Local storage tank",
+    "supplyDays": 4,
+    "supplyTime": "05:30–07:30",
+    "durationHours": 2,
+    "availability": "Regular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-09"
+  },
+  {
+    "id": 12,
+    "area": "Majhgaun",
+    "supplySource": "Community water supply",
+    "supplyDays": 3,
+    "supplyTime": "07:00–08:30",
+    "durationHours": 1.5,
+    "availability": "Irregular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-09"
+  },
+  {
+    "id": 13,
+    "area": "Salyan",
+    "supplySource": "Local spring",
+    "supplyDays": 7,
+    "supplyTime": "05:00–07:00",
+    "durationHours": 2,
+    "availability": "Regular",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-08"
+  },
+  {
+    "id": 14,
+    "area": "Kafaldanda",
+    "supplySource": "Community water supply",
+    "supplyDays": 0,
+    "supplyTime": "No fixed schedule",
+    "durationHours": 0,
+    "availability": "Not confirmed",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-08"
+  },
+  {
+    "id": 15,
+    "area": "Jyamire",
+    "supplySource": "Local storage tank",
+    "supplyDays": 2,
+    "supplyTime": "06:00–07:30",
+    "durationHours": 1.5,
+    "availability": "Unpredictable",
+    "waterQualityConcernReported": "Not assessed",
+    "lastChecked": "2026-12-07"
+  }
+]
