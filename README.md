@@ -57,16 +57,10 @@ sdg-local-impact/
 
 The project focuses on Ward 14, Waling Municipality. Water supply information is intended to be collected from relevant local water supply offices and other verified sources.
 
-**Important:** Any illustrative sample records used during development must be replaced with personally collected and verified records before final submission.
 
 See `sources.md` for data sources and collection details.
 
-## How to Run the Project
 
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Run `index.html` using the VS Code Live Server extension.
-4. Use the search, filter, sorting, favourites, and report features.
 
 ## SDG Connection
 
