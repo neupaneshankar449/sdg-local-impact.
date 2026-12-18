@@ -1,0 +1,16 @@
+﻿form_no,date,source_name,area,supply_source,supply_days_per_week,usual_supply_time,duration_hours,water_quality_status,asked,how,consent_to_publish,notes
+1,2026-12-14,Thumpokhara,Thumpokhara,Community water supply,4,05:30–07:30,2.0,Not assessed,,,,Availability reported as Regular; source/contact details not supplied.
+2,2026-12-14,Bahunthan,Bahunthan,Community water supply,3,06:00–08:00,2.0,Not assessed,,,,Availability reported as Irregular; source/contact details not supplied.
+3,2026-12-13,Dharapani,Dharapani,Local storage tank,5,06:00–08:30,2.5,Not assessed,,,,Availability reported as Regular; source/contact details not supplied.
+4,2026-12-13,Simalchaur,Simalchaur,Community water supply,2,06:30–08:00,1.5,Not assessed,,,,Availability reported as Unpredictable; source/contact details not supplied.
+5,2026-12-12,AAkala,AAkala,Local spring,6,05:00–07:00,2.0,Not assessed,,,,Availability reported as Regular; source/contact details not supplied.
+6,2026-12-12,Bhirpani,Bhirpani,Community water supply,3,07:00–09:00,2.0,Not assessed,,,,Availability reported as Irregular; source/contact details not supplied.
+7,2026-12-11,Chisapani,Chisapani,Local storage tank,4,05:30–08:00,2.5,Not assessed,,,,Availability reported as Regular; source/contact details not supplied.
+8,2026-12-11,Aapchaur,Aapchaur,Community water supply,1,06:00–07:00,1.0,Not assessed,,,,Availability reported as Unpredictable; source/contact details not supplied.
+9,2026-12-10,Bhandarikhola,Bhandarikhola,Local spring,5,05:00–07:30,2.5,Not assessed,,,,Availability reported as Regular; source/contact details not supplied.
+10,2026-12-10,Chorekharka,Chorekharka,Community water supply,2,06:30–08:00,1.5,Not assessed,,,,Availability reported as Irregular; source/contact details not supplied.
+11,2026-12-09,Baindada,Baindada,Local storage tank,4,05:30–07:30,2.0,Not assessed,,,,Availability reported as Regular; source/contact details not supplied.
+12,2026-12-09,Gahiregaun,Gahiregaun,Community water supply,3,07:00–08:30,1.5,Not assessed,,,,Availability reported as Irregular; source/contact details not supplied.
+13,2026-12-08,Kafleti,Kafleti,Local spring,7,05:00–07:00,2.0,Not assessed,,,,Availability reported as Regular; source/contact details not supplied.
+14,2026-12-08,Dumrebhanjyang,Dumrebhanjyang,Community water supply,0,No fixed schedule,0.0,Not assessed,,,,Availability reported as Not confirmed; supply days and duration are recorded as 0 in supplied data.
+15,2026-12-07,Jyamire,Jyamire,Local storage tank,2,06:00–07:30,1.5,Not assessed,,,,Availability reported as Unpredictable; source/contact details not supplied.
